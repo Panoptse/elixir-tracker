@@ -18,7 +18,7 @@ defmodule ElixirTracker.MixProject do
     [
       {:plug_cowboy, "~> 2.6"},
       {:jason, "~> 1.4"},
-      {:httpoison, "~> 2.0"},
+      {:httpoison, "~> 3.0"},
       {:risenexa_tracking, "~> 0.1.0"}
     ]
   end
